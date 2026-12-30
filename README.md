@@ -46,8 +46,6 @@
 
 - **Precision Medicine Interdisciplinary Talent Cultivation Program (54 Hours)** | *National Chung Hsing University (2025/07)*
   - Coursework: *Intelligent Applications of Health Big Data*, *Technological Development and Applications of Genomic Medicine*, and *Molecular Screening, Diagnosis, and Treatment in Precision Medicine*.
-- **Academic Research Ethics Education Certification (6 Hours)** | *Center for Taiwan Academic Research Ethics Education (AREE) (2026/02)*
-  - Covered research integrity, data fabrication/falsification prevention, **Personal Data Protection Act**, **Human Subjects Protection**, and **Research Data Management**.
 
 ---
 
